@@ -170,6 +170,10 @@ export default function Login({ onLoginSuccess }) {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="ayshu@gmail.com"
                 required
+                autoComplete="off"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck="false"
                 disabled={lockoutTime > 0 || isUnlocking}
                 className="w-full pl-10 pr-4 py-3 rounded-xl bg-black/60 border border-pink-500/30 text-white placeholder-pink-300/30 text-sm focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/30 transition-all shadow-inner"
               />
@@ -188,6 +192,10 @@ export default function Login({ onLoginSuccess }) {
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Enter secret password"
                 required
+                autoComplete="off"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck="false"
                 disabled={lockoutTime > 0 || isUnlocking}
                 className="w-full pl-10 pr-10 py-3 rounded-xl bg-black/60 border border-pink-500/30 text-white placeholder-pink-300/30 text-sm focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/30 transition-all shadow-inner"
               />
@@ -202,12 +210,12 @@ export default function Login({ onLoginSuccess }) {
             </div>
           </div>
 
-          {/* Quick Hint Accordion */}
-          <div className="pt-1 text-right">
+          {/* Quick Hint Accordion (Hidden on mobile view) */}
+          <div className="pt-1 text-right hidden sm:block">
             <button
               type="button"
               onClick={() => setShowHint(!showHint)}
-              className="text-[11px] text-amber-300/80 hover:text-amber-200 flex items-center gap-1 ml-auto transition-colors"
+              className="text-[11px] text-amber-300/80 hover:text-amber-200 inline-flex items-center gap-1 ml-auto transition-colors"
             >
               <HelpCircle size={12} />
               <span>{showHint ? 'Hide Hint' : 'Forgot password hint?'}</span>
