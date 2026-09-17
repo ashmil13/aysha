@@ -49,13 +49,28 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--deep-purple);
-  background-image: radial-gradient(circle at 50% 50%, #3a1c4b 0%, #150522 100%);
+  background-color: #0c0314;
+  background-image: radial-gradient(circle at 50% 50%, #240b36 0%, #0c0314 100%);
   color: var(--soft-white);
   overflow-x: hidden;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Force dark input autofill backgrounds & text colors */
+input, select, textarea {
+  color: #ffffff;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #0a0210 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+  transition: background-color 5000s ease-in-out 0s;
 }
 
 /* Helper Utilities */
